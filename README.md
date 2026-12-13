@@ -281,3 +281,15 @@ Built and maintained by the team at [Juspay hyperswitch](https://hyperswitch.io)
 
 
 </div>
+
+---
+
+## About this fork
+
+This repository is a fork of [juspay/hyperswitch-prism](https://github.com/juspay/hyperswitch-prism).
+
+For local integration work, start with the [Unified Connector Service setup guide](setup.md). The [SDK directory](sdk/) contains client code, while [crates](crates/) holds the Rust implementation. Use the [examples](examples/) to trace an integration from the client side.
+
+## Author of the fork notes
+
+Aditya Basavaraj
